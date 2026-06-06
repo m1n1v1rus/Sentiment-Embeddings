@@ -97,6 +97,9 @@ git clone https://github.com/m1n1v1rus/Sentiment-Embeddings-Project.git
 # Install requirements
 pip install -r requirements.txt
 
-# Run notebook
+# Run Interactive Web App (Gradio)
+python app.py
+
+# Or run the Jupyter Notebook
 jupyter notebook Sentiment_Embeddings_Project.ipynb
 ```

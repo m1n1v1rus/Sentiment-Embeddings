@@ -1,0 +1,11 @@
+matplotlib
+numpy
+pandas
+seaborn
+sentence-transformers
+scikit-learn
+tqdm
+umap-learn
+wordcloud
+xgboost
+gradio
